@@ -1,0 +1,25 @@
+#nav_ul{
+  margin:0;
+  padding:0; 
+}
+.nav_li{
+   width:100px;
+   float: left;
+   display: block;
+   border:1px solid red;
+   background: yellow;
+   text-align: center;
+}
+.nav_a{
+  font-size: 20px;
+  color: red;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+}
+.nav_a:hover {
+  background:red;
+  color: yellow;
+}
+
+
